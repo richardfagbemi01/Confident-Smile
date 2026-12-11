@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Consultation | Confident Smile Dental Care Services, Ipaja</title>
+  <meta name="description" content="Book a private dental consultation at Confident Smile, 5a Oluwatosin Street, Ajasa Command, Savanna Bus Stop, Ipaja, Lagos. Call or WhatsApp 0805 229 4018.">
+  <meta name="theme-color" content="#1E3FAE">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Book a consultation at Confident Smile, Ipaja">
+  <meta property="og:description" content="Send your details and confirm your visit on WhatsApp.">
+  <meta property="og:image" content="assets/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="alert-strip">
+    <div class="wrap">
+      <span>Tooth pain right now?</span>
+      <a href="tel:+2348052294018">Call 0805 229 4018</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Confident Smile Dental Care Services, home">
+        <img src="assets/logo-mark.svg" alt="" width="44" height="44">
+        <span class="brand-text"><span class="brand-name">Confident Smile</span><span class="brand-sub">Dental Care Services</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn btn--primary" href="#book">Book a consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Book a private consultation.</h1>
+        <p class="lede">Fill in the short form. WhatsApp opens with your details ready to send, and the clinic replies to confirm your time.</p>
+      </div>
+    </section>
+
+    <section class="section section--after-hero" aria-label="Booking form and clinic details">
+      <div class="wrap contact-grid">
+        <div class="book-card" id="book">
+          <form class="form" id="full-book" data-booking novalidate>
+            <div class="form-body form">
+              <div class="form-row">
+                <div class="field">
+                  <label for="full-book-name">Your name</label>
+                  <input id="full-book-name" name="name" type="text" autocomplete="name" aria-describedby="full-book-name-error" required>
+                  <p class="field-error" id="full-book-name-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="full-book-phone">Phone number</label>
+                  <input id="full-book-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0803 123 4567" aria-describedby="full-book-phone-error" required>
+                  <p class="field-error" id="full-book-phone-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="full-book-service">What do you need help with?</label>
+                <select id="full-book-service" name="service" aria-describedby="full-book-service-error" required>
+                  <option value="">Choose one</option>
+                  <option value="checkup">Check-up and consultation</option>
+                  <option value="cleaning">Scaling and polishing (cleaning)</option>
+                  <option value="fillings">Fillings</option>
+                  <option value="extraction">Tooth extraction</option>
+                  <option value="root-canal">Root canal treatment</option>
+                  <option value="whitening">Teeth whitening</option>
+                  <option value="braces">Braces and aligners</option>
+                  <option value="dentures">Dentures and bridges</option>
+                  <option value="kids">Children’s dental care</option>
+                  <option value="emergency">Tooth pain or emergency</option>
+                  <option value="unsure">I’m not sure yet</option>
+                </select>
+                <p class="field-error" id="full-book-service-error" aria-live="polite"></p>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="full-book-date">Preferred day <span class="opt">(optional)</span></label>
+                  <input id="full-book-date" name="date" type="date">
+                </div>
+                <div class="field">
+                  <label for="full-book-time">Preferred time <span class="opt">(optional)</span></label>
+                  <select id="full-book-time" name="time">
+                    <option value="">Any time</option>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                    <option>Evening</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="full-book-message">Anything we should know? <span class="opt">(optional)</span></label>
+                <textarea id="full-book-message" name="message" placeholder="E.g. pain on the lower left side for three days"></textarea>
+              </div>
+              <div class="field">
+                <label class="check" for="full-book-consent">
+                  <input id="full-book-consent" name="consent" type="checkbox" aria-describedby="full-book-consent-error">
+                  <span>I agree that Confident Smile can contact me by phone or WhatsApp about this booking.</span>
+                </label>
+                <p class="field-error" id="full-book-consent-error" aria-live="polite"></p>
+              </div>
+              <label class="hp" aria-hidden="true">Leave this empty <input type="checkbox" name="botcheck" tabindex="-1"></label>
+              <button class="btn btn--primary btn--block" type="submit">
+                <svg aria-hidden="true"><use href="assets/icons.svg#i-wa"/></svg>Send booking request
+              </button>
+            </div>
+            <div class="form-success" role="status">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg>
+              <h2 class="card-title">Booking request ready</h2>
+              <p>WhatsApp has opened with your details. Press send and the clinic will reply to confirm your time. <span class="js-email-status"></span></p>
+              <a class="text-link js-wa-again" href="https://wa.me/2348052294018" target="_blank" rel="noopener">Open WhatsApp again</a>
+              <button class="text-link link-btn js-book-again" type="button">Book for someone else</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="info-card" aria-label="Clinic details">
+          <div class="info-item">
+            <span class="icon"><svg aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg></span>
+            <div>
+              <h3>Call us</h3>
+              <ul>
+                <li><a href="tel:+2348052294018">0805 229 4018</a></li>
+                <li><a href="tel:+2348164171282">0816 417 1282</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon wa-green"><svg aria-hidden="true"><use href="assets/icons.svg#i-wa"/></svg></span>
+            <div>
+              <h3>WhatsApp</h3>
+              <a href="https://wa.me/2348052294018" target="_blank" rel="noopener">Chat with the clinic</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon"><svg aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg></span>
+            <div>
+              <h3>Visit</h3>
+              <p>5a Oluwatosin Street, Ajasa Command, Savanna Bus Stop, Command, Ipaja, Lagos</p>
+              <p class="info-note">Get off at Savanna Bus Stop; Oluwatosin Street is a short walk away.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon"><svg aria-hidden="true"><use href="assets/icons.svg#i-clock"/></svg></span>
+            <div>
+              <h3>Opening hours</h3>
+              <ul data-render="hours"><li>Call or WhatsApp to confirm today’s hours.</li></ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--flush" aria-labelledby="map-title">
+      <div class="wrap">
+        <div class="section-head section-head--tight">
+          <h2 id="map-title">Find us in Command, Ipaja</h2>
+        </div>
+        <div class="map">
+          <iframe title="Map showing Savanna Bus Stop, Command, Ipaja, Lagos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Savanna+Bus+Stop,+Command,+Ipaja,+Lagos,+Nigeria&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html" aria-label="Confident Smile Dental Care Services, home">
+            <img src="assets/logo-mark.svg" alt="" width="44" height="44">
+            <span class="brand-text"><span class="brand-name">Confident Smile</span><span class="brand-sub">Dental Care Services</span></span>
+          </a>
+          <span class="motto">Clean tooth never decay</span>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p>5a Oluwatosin Street, Ajasa Command, Savanna Bus Stop, Command, Ipaja, Lagos</p>
+        </div>
+        <div>
+          <h3>Call or WhatsApp</h3>
+          <ul>
+            <li><a href="tel:+2348052294018">0805 229 4018</a></li>
+            <li><a href="tel:+2348164171282">0816 417 1282</a></li>
+            <li><a href="https://wa.me/2348052294018" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Book a consultation</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="js-year">2026</span> Confident Smile Dental Care Services</span>
+        <span>Ipaja, Lagos, Nigeria</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/2348052294018" target="_blank" rel="noopener" aria-label="Chat with Confident Smile on WhatsApp">
+    <svg aria-hidden="true"><use href="assets/icons.svg#i-wa"/></svg>
+  </a>
+
+  <script src="js/content.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
